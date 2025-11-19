@@ -92,7 +92,7 @@ int main(void)
     {
         CY_ASSERT(0);
     }
-
+	uint8_t idx = 0;
     /* Enable global interrupts */
     __enable_irq();
 
